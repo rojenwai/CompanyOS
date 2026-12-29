@@ -340,8 +340,8 @@ If Company OS is useful to you, a star helps other founders find it.
 
 ## More from the same author
 
-- [SimuLab](https://github.com/rojenwai/SimuLab): write a few rules and watch a world run in your browser
-- [Astralis](https://github.com/rojenwai/Astralis): real cosmic events turned into live art and music
+- [SimuLab](https://github.com/rojenwai/simulab-sandbox): write a few rules and watch a world run in your browser
+- [Astralis](https://github.com/rojenwai/astralis-universe): real cosmic events turned into live art and music
 
 ---
 
