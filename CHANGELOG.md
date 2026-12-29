@@ -3,6 +3,12 @@
 All notable changes to Company OS. The format is based on [Keep a Changelog](https://keepachangelog.com);
 Company OS uses date-based versions since it is a living framework, not shipped software.
 
+## [Unreleased]
+
+### Changed
+- License changed from MIT to [Apache 2.0](LICENSE), with a [NOTICE](NOTICE) file crediting the
+  original author. Versions already released under MIT stay under MIT.
+
 ## [3.0] - 2026-09 — the runtime
 
 Company OS stops being only a specification. The agent specs are now executed.

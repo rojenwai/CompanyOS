@@ -166,7 +166,7 @@ company-os/
 ├── .github/                       issue/PR templates, community health, CI workflows
 │
 └── README.md  CUSTOMIZE.md  STRUCTURE.md  GLOSSARY.md
-    CONTRIBUTING.md  CHANGELOG.md  ROADMAP.md  LICENSE
+    CONTRIBUTING.md  CHANGELOG.md  ROADMAP.md  LICENSE  NOTICE
 ```
 
 ---
@@ -201,7 +201,8 @@ company-os/
 | [GLOSSARY.md](GLOSSARY.md) | Shared vocabulary |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to add departments, agents, and docs |
 | [CHANGELOG.md](CHANGELOG.md) · [ROADMAP.md](ROADMAP.md) | What changed · what's next |
-| [LICENSE](LICENSE) | MIT |
+| [LICENSE](LICENSE) | Apache 2.0 |
+| [NOTICE](NOTICE) | Author credit to keep when sharing |
 
 ---
 
@@ -331,4 +332,4 @@ Company OS was created, designed and built by [Rojen Wairokpam](https://github.c
 
 ## License
 
-Company OS is released under the [MIT License](LICENSE) — free to clone, customize, and use commercially.
+Company OS is released under the [Apache License 2.0](LICENSE) — free to clone, customize, and use commercially. If you share or build on it, keep the [LICENSE](LICENSE) and [NOTICE](NOTICE) files, which credit the original author.

@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Dynamic multi-agent orchestration runtime over the CompanyOS agent specifications."
 readme = "README.md"
 requires-python = ">=3.11"
-license = { text = "MIT" }
+license = { text = "Apache-2.0" }
 keywords = ["agents", "orchestration", "multi-agent", "llm", "companyos"]
 
 # No required dependencies. Providers speak HTTP through the standard library,
