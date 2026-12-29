@@ -4,7 +4,16 @@
 
 > **The open-source operating system for AI-native technology companies.**
 >
-> Version: 3.0 · Clone it, customize it, and run a company from idea to global scale.
+> Version: 3.1 · Clone it, customize it, and run a company from idea to global scale.
+
+[![CI](https://github.com/rojenwai/CompanyOS/actions/workflows/docs-check.yml/badge.svg)](https://github.com/rojenwai/CompanyOS/actions/workflows/docs-check.yml) [![License](https://img.shields.io/badge/license-Apache_2.0-blue)](LICENSE)
+
+<p align="center">
+  <img src="images/demo.gif" width="100%" alt="A terminal running one CompanyOS command: the runtime picks four agents, runs them, reviews their work and prints the agent map" />
+</p>
+
+*A real run of the runtime. By default it is offline and uses a mock provider, so the orchestration is
+real but the agents' answers are simulated. [Connect a model](runtime/README.md#providers) for real answers.*
 
 Company OS is not a prompt repository, a code template, or a business plan. It is the **central
 source of truth** for how an AI-native company operates: organizational structure, engineering
@@ -40,9 +49,11 @@ And a third piece that *executes* the second one: [runtime/](runtime/README.md).
 The [runtime](runtime/README.md) reads the agent specs in [ai/agents/](ai/agents/README.md) and
 orchestrates them. It selects the agents a request needs, spawns temporary instances of only those,
 runs independent work in parallel, reviews it, and synthesizes the result. No dependencies, and no
-API key required to try it:
+API key required to try it, only Python 3.11 or newer:
 
 ```bash
+git clone https://github.com/rojenwai/CompanyOS.git
+cd CompanyOS/runtime
 python -m companyos run "Design and implement authentication for a web application."
 ```
 
@@ -156,7 +167,7 @@ company-os/
 │   ├── companyos/                 registry · planner · decomposer · selector · spawner
 │   │                              scheduler · reviewer · synthesizer · agent map
 │   │                              providers (anthropic · openai · local · mock) · tools · memory
-│   └── tests/                     220 tests, stdlib only, no API keys needed
+│   └── tests/                     222 tests, stdlib only, no API keys needed
 │
 ├── starter-kits/              ◀── PICK YOUR COMPANY TYPE ────────────────────
 │   └── ai-startup/ saas/ developer-tools/ enterprise-b2b/ marketplace/
@@ -317,10 +328,20 @@ templates, code of conduct, security policy, support, funding, and a stale-issue
 To add a department, copy [handbook/templates/department-template/](handbook/templates/department-template/)
 and fill it in. To add an agent, copy [ai/agents/agent-template.md](ai/agents/agent-template.md). Run
 `python scripts/check-links.py` and `python scripts/check-structure.py` before opening a PR. See
-[CONTRIBUTING.md](CONTRIBUTING.md) for the full conventions.
+[CONTRIBUTING.md](CONTRIBUTING.md) for the full conventions, or pick a
+[good first issue](https://github.com/rojenwai/CompanyOS/labels/good%20first%20issue).
+
+If Company OS is useful to you, a star helps other founders find it.
 
 > The original single-file operating manual that seeded this repository was decomposed into the
 > structure above. Its full text is preserved in git history (pre-decomposition `README.md`).
+
+---
+
+## More from the same author
+
+- [SimuLab](https://github.com/rojenwai/SimuLab): write a few rules and watch a world run in your browser
+- [Astralis](https://github.com/rojenwai/Astralis): real cosmic events turned into live art and music
 
 ---
 

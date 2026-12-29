@@ -5,6 +5,16 @@ Company OS uses date-based versions since it is a living framework, not shipped 
 
 ## [Unreleased]
 
+## [3.1] - 2026-12
+
+### Added
+- A recording of a real runtime run at the top of the [README](README.md).
+
+### Fixed
+- The first command in the README failed when run from the repository root. The docs now say to run it
+  from `runtime/`.
+- The runtime refuses Windows drive paths as absolute on every operating system.
+
 ### Changed
 - License changed from MIT to [Apache 2.0](LICENSE), with a [NOTICE](NOTICE) file crediting the
   original author. Versions already released under MIT stay under MIT.

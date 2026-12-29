@@ -6,9 +6,10 @@
 agents a request needs, spawns temporary instances of them, executes independent work in parallel,
 reviews the results, and synthesizes an answer.
 
-No dependencies. No API key required to try it.
+No dependencies. No API key required to try it. Run every command on this page from the `runtime/` folder:
 
 ```bash
+cd runtime
 python -m companyos run "Design and implement authentication for a web application."
 ```
 
@@ -347,7 +348,7 @@ Each carries the run id, task id, agent id, parent agent, timestamp, and step-sp
 
 ## Tests
 
-220 tests, stdlib `unittest`, no network and no API keys — the mock provider stands in for the model.
+222 tests, stdlib `unittest`, no network and no API keys — the mock provider stands in for the model.
 
 ```bash
 python runtime/run_tests.py          # from the repo root
