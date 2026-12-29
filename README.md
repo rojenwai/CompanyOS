@@ -1,5 +1,7 @@
 # Company OS
 
+**Created by [Rojen Wairokpam](https://github.com/rojenwai)**
+
 > **The open-source operating system for AI-native technology companies.**
 >
 > Version: 3.0 · Clone it, customize it, and run a company from idea to global scale.
@@ -318,6 +320,12 @@ and fill it in. To add an agent, copy [ai/agents/agent-template.md](ai/agents/ag
 
 > The original single-file operating manual that seeded this repository was decomposed into the
 > structure above. Its full text is preserved in git history (pre-decomposition `README.md`).
+
+---
+
+## Credits
+
+Company OS was created, designed and built by [Rojen Wairokpam](https://github.com/rojenwai).
 
 ---
 
