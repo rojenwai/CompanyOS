@@ -36,6 +36,7 @@ the result. See [orchestration/runtime.md](orchestration/runtime.md) for the def
 distinction it rests on.
 
 ```bash
+cd runtime
 python -m companyos run "Design and implement authentication for a web application."
 ```
 
