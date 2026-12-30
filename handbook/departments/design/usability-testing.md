@@ -15,3 +15,5 @@ Task completion · time on task · error rate · navigation · user satisfaction
 
 Results are stored in [research memory](../../../ai/memory/research-memory.md) and inform the next
 [iteration](../post-launch/README.md).
+
+See the [Saved Views usability test report](examples/usability-test-report.md) for a worked example.
