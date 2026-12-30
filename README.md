@@ -2,7 +2,7 @@
 
 **Created by [Rojen Wairokpam](https://github.com/rojenwai)**
 
-**Read this in:** English · [हिन्दी](README.hi.md)
+**Read this in:** English · [Español](README.es.md) · [हिन्दी](README.hi.md)
 
 > **The open-source operating system for AI-native technology companies.**
 >
