@@ -2,6 +2,8 @@
 
 **Created by [Rojen Wairokpam](https://github.com/rojenwai)**
 
+**Read this in:** English · [हिन्दी](README.hi.md)
+
 > **The open-source operating system for AI-native technology companies.**
 >
 > Version: 3.1 · Clone it, customize it, and run a company from idea to global scale.
