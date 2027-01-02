@@ -2,7 +2,7 @@
 
 **Creado por [Rojen Wairokpam](https://github.com/rojenwai)**
 
-**Leer en** [English](README.md) · Español · [हिन्दी](README.hi.md)
+**Leer en** [English](README.md) · Español · [Français](README.fr.md) · [हिन्दी](README.hi.md)
 
 > **El sistema operativo de código abierto para empresas tecnológicas que integran la IA desde el primer día.**
 >
