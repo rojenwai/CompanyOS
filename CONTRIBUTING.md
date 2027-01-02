@@ -17,16 +17,16 @@ or extend content so the system stays consistent.
 
 ## Adding a new department
 
-1. Copy [`templates/department-template/`](handbook/templates/department-template/) to `<department>/`.
+1. Copy [`handbook/templates/department-template/`](handbook/templates/department-template/) to `handbook/departments/<department>/`.
 2. Fill in every file. Start with `README.md`, `mission.md`, `principles.md`, then the operational files.
-3. Create the department's agents under `agents/<department>/` from [`agents/agent-template.md`](ai/agents/agent-template.md), and index them in `<department>/agents.md`.
+3. Create the department's agents under `ai/agents/<division>/` from [`ai/agents/agent-template.md`](ai/agents/agent-template.md), and index them in `handbook/departments/<department>/agents.md`.
 4. Add the department to the repository map in the root [README.md](README.md) and to [STRUCTURE.md](STRUCTURE.md).
 
 ## Adding a new agent
 
-1. Copy [`agents/agent-template.md`](ai/agents/agent-template.md) to `agents/<division>/<agent-name>.md`.
+1. Copy [`ai/agents/agent-template.md`](ai/agents/agent-template.md) to `ai/agents/<division>/<agent-name>.md`.
 2. Complete all **11 sections** — an agent spec is incomplete if any section is missing.
-3. Register it in [`agents/README.md`](ai/agents/README.md) and the owning department's `agents.md`.
+3. Register it in [`ai/agents/README.md`](ai/agents/README.md) and `handbook/departments/<department>/agents.md`.
 
 ## Adding a starter kit
 
@@ -41,7 +41,7 @@ or extend content so the system stays consistent.
 - **Markdown** throughout. Use tables for structured comparisons, fenced code blocks for diagrams/trees.
 - **Headings** are sentence-descriptive and unique within a file.
 - **Lists over prose** for procedures, checklists, and criteria.
-- **Relative links** only (`../orchestration/README.md`), never absolute paths or external mirrors of internal content.
+- **Relative links** only (`ai/orchestration/README.md`), never absolute paths or external mirrors of internal content.
 
 ---
 
