@@ -2,7 +2,7 @@
 
 **Créé par [Rojen Wairokpam](https://github.com/rojenwai)**
 
-**Lire en** [English](README.md) · Français · [हिन्दी](README.hi.md)
+**Lire en** [English](README.md) · [Español](README.es.md) · Français · [हिन्दी](README.hi.md)
 
 > **Le système d’exploitation open source des entreprises technologiques conçues dès le départ autour de l’IA.**
 >
